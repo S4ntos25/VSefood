@@ -1,0 +1,20 @@
+<svg width="300" height="200" viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="200" fill="#FFF8DC"/>
+  <ellipse cx="150" cy="140" rx="100" ry="40" fill="#8B4513"/>
+  <rect x="70" y="100" width="160" height="60" rx="8" fill="#CD853F"/>
+  <rect x="75" y="105" width="150" height="50" rx="6" fill="#DEB887"/>
+  <rect x="80" y="110" width="140" height="8" fill="#8B0000"/>
+  <rect x="80" y="125" width="140" height="6" fill="#FFFFE0"/>
+  <rect x="80" y="135" width="140" height="8" fill="#8B0000"/>
+  <rect x="80" y="148" width="140" height="6" fill="#FFFFE0"/>
+  <circle cx="100" cy="115" r="3" fill="#228B22"/>
+  <circle cx="130" cy="118" r="2" fill="#228B22"/>
+  <circle cx="160" cy="115" r="3" fill="#228B22"/>
+  <circle cx="190" cy="117" r="2" fill="#228B22"/>
+  <circle cx="110" cy="140" r="2" fill="#228B22"/>
+  <circle cx="170" cy="142" r="2" fill="#228B22"/>
+  <ellipse cx="120" cy="125" rx="4" ry="2" fill="#FFD700"/>
+  <ellipse cx="180" cy="130" rx="3" ry="2" fill="#FFD700"/>
+  <ellipse cx="150" cy="148" rx="5" ry="2" fill="#FFD700"/>
+  <text x="150" y="180" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#333">Lasanha Bolonhesa</text>
+</svg>

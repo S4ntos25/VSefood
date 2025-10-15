@@ -1,0 +1,23 @@
+<svg width="300" height="200" viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="200" fill="#FFF8F0"/>
+  <ellipse cx="150" cy="140" rx="50" ry="25" fill="#E6E6FA"/>
+  <rect x="125" y="60" width="50" height="80" rx="25" fill="#FFB6C1"/>
+  <rect x="130" y="65" width="40" height="70" rx="20" fill="#FF69B4"/>
+  <rect x="135" y="70" width="30" height="60" rx="15" fill="#FF1493"/>
+  <circle cx="140" cy="85" r="3" fill="#DC143C"/>
+  <circle cx="160" cy="90" r="3" fill="#DC143C"/>
+  <circle cx="150" cy="100" r="4" fill="#DC143C"/>
+  <circle cx="145" cy="110" r="2" fill="#DC143C"/>
+  <circle cx="165" cy="105" r="2" fill="#DC143C"/>
+  <circle cx="135" cy="95" r="2" fill="#8B008B"/>
+  <circle cx="155" cy="80" r="2" fill="#8B008B"/>
+  <circle cx="170" cy="95" r="2" fill="#8B008B"/>
+  <circle cx="125" cy="100" r="2" fill="#8B008B"/>
+  <ellipse cx="145" cy="75" rx="4" ry="2" fill="#FFFFFF"/>
+  <ellipse cx="160" cy="85" rx="3" ry="2" fill="#FFFFFF"/>
+  <ellipse cx="150" cy="95" rx="2" ry="1" fill="#FFFFFF"/>
+  <rect x="145" y="45" width="10" height="20" rx="5" fill="#32CD32"/>
+  <ellipse cx="150" cy="40" rx="8" ry="4" fill="#32CD32"/>
+  <path d="M142 42 Q150 38 158 42" stroke="#228B22" stroke-width="2" fill="none"/>
+  <text x="150" y="180" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#333">Smoothie de Frutas</text>
+</svg>
